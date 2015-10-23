@@ -11,5 +11,5 @@ Not Yet.
 #Is this legal ?
 Yes, it's legal since it doesnt use the Nintendo's console firmware dump. (google : HL Emulation)
 
-#Roadmap : 
+#Roadmap 
 TODO
