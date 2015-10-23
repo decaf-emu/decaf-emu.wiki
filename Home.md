@@ -3,7 +3,7 @@ Welcome to the decaf-emu wiki!
 #FAQ : 
 
 #Why Windows 10 only ?
-The edeveloppers intend to use DX12 (may be Vulkan and other low level API's) in order to translate directly the WiiU gpu calls to DX12 calls. This helps reducing the extra load on the CPU caused by transalting WiiU calls to multiple API calls.
+The developpers are using DX12 (may be Vulkan and other low level API's later on) in order to directly translate the WiiU GPU calls to DX12 calls. This helps reducing the extra load on the CPU caused by translating WiiU calls to multiple API calls.
 
 #System Requirements ?
 Not Yet.
