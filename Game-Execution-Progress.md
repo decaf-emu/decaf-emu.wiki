@@ -1,5 +1,5 @@
-# Compatibility list
-This page summarizes the compatibility of Decaf with commercial games.
+# Game Execution Progress
+This page summarizes the compatibility of Decaf with commercial games. It's too soon to have perfect emulation of AAA titles, so no need to open issues for that.
 
 ##  Playable
 Means the game is almost playable like in a real Wii U. (i.e., minor or no bugs)
